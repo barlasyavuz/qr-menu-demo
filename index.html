@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kök QR Menü</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="splash" id="splash">
+    <div class="splash-pattern"></div>
+    <div class="splash-inner">
+      <img src="assets/kok-logo.png" alt="Kök Logo" class="splash-logo">
+      <h1 class="brand-name">Kök</h1>
+      <div class="logo-ring"></div>
+    </div>
+  </div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <button class="icon-button" type="button" id="menuToggle" aria-label="Menü">☰</button>
+
+      <div class="brand">
+        <img src="assets/kok-logo.png" alt="Kök Logo">
+        <div>
+          <h1 class="brand-name">Kök</h1>
+          <p>Doğadan ilham alan lezzetler</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-button receipt-button" type="button" id="receiptToggle" aria-label="Fiş">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 3h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2V5a2 2 0 0 1 2-2Z" />
+            <path d="M9 8h6" />
+            <path d="M9 12h6" />
+            <path d="M9 16h4" />
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-button" type="button" id="searchToggle" aria-label="Ara">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.5-3.5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="search-box" id="searchBox">
+      <input type="text" id="searchInput" placeholder="Ürün ara..." autocomplete="off" />
+    </section>
+
+    <nav class="categories">
+      <button class="category-btn active" data-category="all">Tümü</button>
+      <button class="category-btn" data-category="Başlangıçlar">Başlangıçlar</button>
+      <button class="category-btn" data-category="Ana Yemekler">Ana</button>
+      <button class="category-btn" data-category="Salatalar">Salatalar</button>
+      <button class="category-btn" data-category="Tatlılar">Tatlılar</button>
+      <button class="category-btn" data-category="Kahveler">Kahveler</button>
+      <button class="category-btn" data-category="İmza İçecekler">İmza</button>
+      <button class="category-btn" data-category="Klasik İçecekler">İçecekler</button>
+      <button class="category-btn" data-category="Şarap Eşleşmeleri">Şarap</button>
+    </nav>
+
+    <section class="menu-list" id="menuList"></section>
+
+    <footer class="footer">QR MEMÜ</footer>
+  </main>
+
+  <section class="side-menu" id="sideMenu">
+    <div class="side-menu-head">
+      <div class="side-menu-brand">
+        <img src="assets/kok-logo.png" alt="Kök Logo">
+        <div>
+          <h2>Kök</h2>
+          <p>Doğadan ilham alan lezzetler</p>
+        </div>
+      </div>
+      <button class="icon-button" type="button" id="closeSideMenu">×</button>
+    </div>
+
+    <button class="side-menu-link" type="button" id="menuHomeBtn">Menü</button>
+    <button class="side-menu-link" type="button" id="allergenInfoBtn">Alerjen Bilgilendirmesi</button>
+    <button class="side-menu-link" type="button" id="nutritionInfoBtn">Beslenme Bilgilendirmesi</button>
+    <button class="side-menu-link" type="button" id="aboutInfoBtn">Restoran Hakkında</button>
+    <button class="side-menu-link" type="button">QR MEMÜ</button>
+  </section>
+
+  <section class="info-page" id="allergenInfoPage">
+    <div class="info-page-head">
+      <button class="icon-button" type="button" id="closeAllergenInfo">×</button>
+      <div>
+        <h2>Alerjen Bilgilendirmesi</h2>
+        <p>Ürünlerde bulunabilecek alerjen içerikler</p>
+      </div>
+    </div>
+
+    <div class="info-page-content">
+      <p class="info-intro">
+        Bu menüde yer alan ikonlar, ürünlerde bulunabilecek temel alerjenleri hızlıca görmenizi sağlar.
+        Detaylı bilgi için servis ekibinden destek alabilirsiniz.
+      </p>
+
+      <div class="allergen-info-list">
+        <div class="allergen-info-row"><div class="allergen-info-mark">G</div><div><h3>Gluten</h3><p>Buğday ve benzeri tahıllar içerebilir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">S</div><div><h3>Süt</h3><p>Süt ve süt ürünleri içerebilir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">Y</div><div><h3>Yumurta</h3><p>Yumurta veya yumurta bazlı içerikler bulunabilir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">B</div><div><h3>Balık</h3><p>Balık ürünü veya balık bazlı içerik içerebilir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">K</div><div><h3>Kabuklu Deniz Ürünü</h3><p>Karides ve benzeri deniz ürünleri içerebilir.</p></div></div>
+      </div>
+
+      <div class="info-warning">
+        Bilgiler işletmenin reçete, porsiyon ve tedarikçi beyanlarına göre hazırlanır.
+      </div>
+    </div>
+  </section>
+
+  <section class="info-page" id="nutritionInfoPage">
+    <div class="info-page-head">
+      <button class="icon-button" type="button" id="closeNutritionInfo">×</button>
+      <div>
+        <h2>Beslenme Bilgilendirmesi</h2>
+        <p>Enerji ve beslenme sembolleri hakkında</p>
+      </div>
+    </div>
+
+    <div class="info-page-content">
+      <p class="info-intro">
+        Bu menüde yer alan enerji değerleri standart porsiyonlara göre yaklaşık olarak hesaplanır.
+        Porsiyon, sos ve ek malzemeler değerleri değiştirebilir.
+      </p>
+
+      <div class="allergen-info-list">
+        <div class="allergen-info-row"><div class="allergen-info-mark">0–200</div><div><h3>Hafif Seçenekler</h3><p>Daha düşük enerji değerine sahip ürünler.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">200+</div><div><h3>Orta Enerji</h3><p>Günlük öğün dengesine göre tercih edilebilir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">500+</div><div><h3>Ana Öğün Seviyesi</h3><p>Daha yüksek enerji içeren doyurucu tabaklar.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">🌿</div><div><h3>Vejetaryen</h3><p>Et veya balık içermeyen ürünleri belirtir.</p></div></div>
+        <div class="allergen-info-row"><div class="allergen-info-mark">🌱</div><div><h3>Vegan</h3><p>Hayvansal içerik bulunmayan ürünleri belirtir.</p></div></div>
+      </div>
+
+      <div class="info-warning">
+        Enerji değerleri yaklaşık hesaplamalardır ve yalnızca bilgilendirme amacı taşır.
+      </div>
+    </div>
+  </section>
+
+  <section class="about-page" id="aboutInfoPage">
+    <div class="about-head">
+      <button class="icon-button" type="button" id="closeAboutInfo">×</button>
+      <div>
+        <h2>Kök</h2>
+        <p>Doğadan ilham alan lezzetler</p>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <img src="assets/kok-exterior.jpg" alt="Kök dış cephe" class="about-image">
+      <section class="about-block">
+        <span>Hikâyemiz</span>
+        <h3>Doğadan ilham alan modern bir mutfak.</h3>
+        <p>KÖK, Ege’nin zeytin ağaçlarından, taş dokusundan ve mevsimsel ürünlerinden ilham alan sakin bir restoran deneyimi sunar.</p>
+      </section>
+
+      <img src="assets/kok-interior.jpg" alt="Kök iç mekan" class="about-image">
+      <section class="about-block">
+        <span>Atmosfer</span>
+        <h3>Zeytin yeşili, ahşap ve doğal ışık.</h3>
+        <p>İç mekânda doğal malzemeler, sade çizgiler ve sıcak ışık kullanılır.</p>
+      </section>
+
+      <img src="assets/kok-chef.jpg" alt="Kök mutfak" class="about-image">
+      <section class="about-block">
+        <span>Mutfak</span>
+        <h3>Mevsimlik ürünler, temiz tabaklar.</h3>
+        <p>Menü; yerel üreticilerden gelen ürünler, günlük hazırlıklar ve dengeli lezzetler üzerine kurulur.</p>
+      </section>
+
+      <img src="assets/kok-view.jpg" alt="Kök manzara" class="about-image">
+      <section class="about-block">
+        <span>Manzara</span>
+        <h3>Akşamüstü ışığında yavaşlayan bir sofra.</h3>
+        <p>KÖK, manzarayı yalnızca arka plan olarak değil, yemek deneyiminin doğal bir parçası olarak görür.</p>
+      </section>
+
+      <img src="assets/kok-olive-tree.jpg" alt="Zeytin ağacı" class="about-image">
+      <section class="about-values">
+        <div><strong>Mevsimlik</strong><p>Taze ürünler</p></div>
+        <div><strong>Yerel</strong><p>Üretici iş birlikleri</p></div>
+        <div><strong>Sade</strong><p>Dengeli tabaklar</p></div>
+      </section>
+    </div>
+  </section>
+
+  <section class="cart-page" id="cartPage">
+    <div class="cart-page-head">
+      <button class="icon-button" type="button" id="closeCartPage">×</button>
+      <div>
+        <h2>Fiş</h2>
+        <p>Seçtiğiniz ürünler</p>
+      </div>
+    </div>
+
+    <div class="cart-page-list" id="cartPageList"></div>
+
+    <div class="cart-page-bottom">
+      <button class="convert-receipt-btn" type="button" id="convertReceiptBtn">Fişe dönüştür</button>
+      <div class="cart-page-total">
+        <span>Toplam</span>
+        <strong id="cartPageTotal">₺0</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="simple-receipt-page" id="simpleReceiptPage">
+    <div class="simple-receipt-card">
+      <button class="simple-close-btn" type="button" id="closeSimpleReceipt">×</button>
+      <div class="simple-receipt-brand">
+        <img src="assets/kok-logo.png" alt="Kök Logo">
+        <h2>Kök</h2>
+      </div>
+      <p class="receipt-subtitle">Sipariş fişi</p>
+      <div class="simple-receipt-list" id="simpleReceiptList"></div>
+      <div class="simple-receipt-total">
+        <span>Toplam</span>
+        <strong id="simpleReceiptTotal">₺0</strong>
+      </div>
+      <p class="receipt-note">Bu ekranı garsona gösterebilirsiniz.</p>
+    </div>
+  </section>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <section class="bottom-sheet" id="bottomSheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-content" id="sheetContent"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
