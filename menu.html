@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÖK | İşletme Paneli</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<button class="ai-float-btn" id="aiFloatBtn" type="button" aria-label="Menüzen AI">
+  <img src="assets/menuzen-ai.png" alt="">
+</button>
+
+<section class="ai-chat-panel" id="aiChatPanel">
+  <div class="ai-chat-head">
+    <div class="ai-brand-head">
+      <img src="assets/menuzen-ai-text.png" alt="Menüzen AI">
+      <p>Menü performansı asistanı</p>
+    </div>
+    <button type="button" id="closeAiChat">×</button>
+  </div>
+
+  <div class="ai-chat-body">
+    <div class="ai-welcome">
+      <img src="assets/menuzen-ai.png" alt="">
+      <div class="ai-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Merhaba, ben MENÜZEN AI.</h3>
+      <p>Menünüzü optimize etmenize, yorumları analiz etmenize ve daha iyi kararlar almanıza yardımcı oluyorum.</p>
+    </div>
+
+    <div class="ai-quick-actions">
+      <button>Bu ayı özetle</button>
+      <button>Yorumları analiz et</button>
+      <button>Menüde neyi öne çıkarayım?</button>
+      <button>Şikâyetleri çıkar</button>
+      <button>Hızlı öneri ver</button>
+    </div>
+
+    <div class="ai-date">Bugün</div>
+
+    <div class="ai-message user">
+      Yorumları analiz et, müşteriler en çok neyi beğeniyor, neyi geliştirmemiz gerekiyor?
+    </div>
+
+    <div class="ai-bot-row">
+      <img src="assets/menuzen-ai.png" alt="" class="ai-avatar">
+      <div class="ai-message bot">
+        Son 1.248 siparişe ait yorumları inceledim. Olumlu geri bildirimlerin büyük kısmı yemek kalitesi, lezzet ve sunum ile ilgili.
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-chat-input">
+    <input type="text" placeholder="Bir şey sorun...">
+    <button type="button">→</button>
+  </div>
+</section>
+<body>
+
+  <aside class="sidebar">
+<div class="brand">
+  <img src="assets/kok-logo.png" alt="KÖK Logo" class="brand-logo">
+   <div class="brand-name">Kök</div>
+</div>
+
+    <div class="venue-card">
+      <div>
+        <strong>KÖK Fine Dining</strong>
+        <span>Bebek, İstanbul</span>
+      </div>
+      <span>⌄</span>
+    </div>
+
+    <nav class="side-nav">
+      <a href="panel.html">Panel</a>
+      <a class="active" href="menu.html">Menü</a>
+      <a href="products.html">Ürünler</a>
+      <a href="feedback.html">Geri Bildirimler</a>
+      <a href="tables.html">Masalar</a>
+      <a href="reports.html">Raporlar</a>
+      <a href="settings.html">Ayarlar</a>
+    </nav>
+
+    <a class="qr-card"  href="https://barlasyavuz.github.io/qr-menu-demo/"></div>
+      <strong>QR Menü’nüzü görüntüleyin</strong>
+      <p>Misafirlerin gördüğü menüyü önizleyin.</p>
+      <button>→</button>
+    </a>
+
+    <div class="owner-card">
+      <img src="assets/kok-logo.png" alt="KÖK" class="owner-logo">
+      <div>
+        <strong>Kök Fine Dining</strong>
+        <span>İşletme Sahibi</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard">
+  <header class="topbar">
+    <div>
+      <h1>Menü Yönetimi</h1>
+      <p>Menü kategorilerini, sıralamayı ve görünürlüğü yönetin.</p>
+    </div>
+
+    <div class="top-actions">
+      <button>20 Mayıs – 26 Mayıs 2025</button>
+      <button>Filtrele</button>
+      <button class="green-btn">+ Yeni Kategori</button>
+    </div>
+  </header>
+
+  <section class="menu-layout">
+    <div class="panel-card categories-card">
+      <div class="card-head">
+        <h3>Kategoriler <span>5</span></h3>
+        <button>+</button>
+      </div>
+
+      <div class="category-list">
+        <div class="category-item active">
+          <span class="drag">⋮⋮</span>
+          <div class="cat-icon">🍴</div>
+          <div>
+            <strong>Başlangıçlar</strong>
+            <p>6 ürün</p>
+          </div>
+          <i></i>
+        </div>
+
+        <div class="category-item">
+          <span class="drag">⋮⋮</span>
+          <div class="cat-icon">🍲</div>
+          <div>
+            <strong>Ana Yemekler</strong>
+            <p>12 ürün</p>
+          </div>
+          <i></i>
+        </div>
+
+        <div class="category-item">
+          <span class="drag">⋮⋮</span>
+          <div class="cat-icon">🍝</div>
+          <div>
+            <strong>Makarnalar</strong>
+            <p>7 ürün</p>
+          </div>
+          <i></i>
+        </div>
+
+        <div class="category-item">
+          <span class="drag">⋮⋮</span>
+          <div class="cat-icon">🍰</div>
+          <div>
+            <strong>Tatlılar</strong>
+            <p>5 ürün</p>
+          </div>
+          <i></i>
+        </div>
+
+        <div class="category-item">
+          <span class="drag">⋮⋮</span>
+          <div class="cat-icon">🍷</div>
+          <div>
+            <strong>İçecekler</strong>
+            <p>10 ürün</p>
+          </div>
+          <i></i>
+        </div>
+      </div>
+
+      <div class="add-category">
+        <strong>+ Yeni kategori ekleyin</strong>
+        <p>Sürükleyip bırakarak sıralama yapabilirsiniz.</p>
+      </div>
+    </div>
+
+    <div class="panel-card product-manage-card">
+      <div class="menu-card-title">
+        <div>
+          <h3>Başlangıçlar <span>6 ürün</span></h3>
+          <p>Hafif ve lezzetli başlangıçlar.</p>
+        </div>
+        <div>
+          <button>+ Ürün Ekle</button>
+          <button>...</button>
+        </div>
+      </div>
+
+      <table class="manage-table">
+        <thead>
+          <tr>
+            <th>Ürün</th>
+            <th>Fiyat</th>
+            <th>Durum</th>
+            <th>İşlemler</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="assets/bonfile.jpg">Bonfile <small>demi-glace sos, brokoli, havuç, patates püresi, zeytinyağı, tuz, karabiber</small></td>
+            <td>675 ₺</td>
+            <td><span class="status active">Aktif</span></td>
+            <td><button>✎</button><button class="delete">⌫</button></td>
+          </tr>
+          <tr>
+            <td><img src="assets/burrata-bruschetta.jpg">Burrata <small>Burrata peyniri, cherry domates, roka</small></td>
+            <td>380 ₺</td>
+            <td><span class="status active">Aktif</span></td>
+            <td><button>✎</button><button class="delete">⌫</button></td>
+          </tr>
+          <tr>
+            <td><img src="assets/karides-guvec.jpg">Karides Güveç <small>Acı mayo sos, lime</small></td>
+            <td>420 ₺</td>
+            <td><span class="status active">Aktif</span></td>
+            <td><button>✎</button><button class="delete">⌫</button></td>
+          </tr>
+          <tr>
+            <td><img src="assets/kuzu-incik.jpg">Kuzu İncik <small>Kök sebzeler, Doğal et suyu</small></td>
+            <td>760 ₺</td>
+            <td><span class="status passive">Pasif</span></td>
+            <td><button>✎</button><button class="delete">⌫</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <aside class="menu-side">
+      <div class="panel-card menu-settings">
+        <h3>Menü Ayarları</h3>
+        <p><span>Menü Durumu</span><strong>Yayında</strong></p>
+        <p><span>QR Menü Görünürlüğü</span><strong>Açık</strong></p>
+        <p><span>Son Güncelleme</span><b>Bugün 14:32</b></p>
+        <p><span>Toplam Ürün</span><b>53 ürün</b></p>
+        <p><span>Aktif Kategori</span><b>8 kategori</b></p>
+      </div>
+
+      <div class="panel-card qr-preview">
+        <h3>QR Menü Önizleme</h3>
+        <p>Misafirlerinizin göreceği menüyü önizleyin.</p>
+        <div class="qr-box">▦</div>
+        <button>Menüyü Önizle ↗</button>
+      </div>
+
+      <div class="tip menu-tip">
+        İpucu: Kategorileri sürükleyerek sıralayın. Pasif ürünler misafirlerinize görünmez.
+      </div>
+    </aside>
+  </section>
+</main>
+  <script src="menuzen-data.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

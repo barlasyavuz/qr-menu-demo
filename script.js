@@ -589,11 +589,32 @@ const products = [
 }
 ];
 
+function showCartHint() {
+  cartHint.classList.add("show");
+
+  setTimeout(() => {
+    cartHint.classList.remove("show");
+  }, 2200);
+}
+
+const cartHint = document.getElementById("cartHint");
+function showCartHint() {
+  cartHint.classList.add("show");
+
+  setTimeout(() => {
+    cartHint.classList.remove("show");
+  }, 2200);
+}
 const menuList = document.getElementById("menuList");
 const categories = document.querySelectorAll(".category-btn");
 const searchToggle = document.getElementById("searchToggle");
 const searchBox = document.getElementById("searchBox");
 const searchInput = document.getElementById("searchInput");
+
+const tableWheel = document.getElementById("tableWheel");
+const tableWarning = document.getElementById("tableWarning");
+
+let selectedTable = "";
 
 const splash = document.getElementById("splash");
 const backdrop = document.getElementById("backdrop");
@@ -601,11 +622,14 @@ const bottomSheet = document.getElementById("bottomSheet");
 const sheetContent = document.getElementById("sheetContent");
 
 const cartCount = document.getElementById("cartCount");
+const cartToast = document.getElementById("cartToast");
 const receiptToggle = document.getElementById("receiptToggle");
 const cartPage = document.getElementById("cartPage");
 const closeCartPage = document.getElementById("closeCartPage");
 const cartPageList = document.getElementById("cartPageList");
 const cartPageTotal = document.getElementById("cartPageTotal");
+const menuDim = document.getElementById("menuDim");
+const firstTip = document.getElementById("firstTip");
 
 const convertReceiptBtn = document.getElementById("convertReceiptBtn");
 const simpleReceiptPage = document.getElementById("simpleReceiptPage");
@@ -621,6 +645,7 @@ const menuHomeBtn = document.getElementById("menuHomeBtn");
 const allergenInfoBtn = document.getElementById("allergenInfoBtn");
 const allergenInfoPage = document.getElementById("allergenInfoPage");
 const closeAllergenInfo = document.getElementById("closeAllergenInfo");
+const panelPageBtn = document.getElementById("panelPageBtn");
 
 const nutritionInfoBtn = document.getElementById("nutritionInfoBtn");
 const nutritionInfoPage = document.getElementById("nutritionInfoPage");
@@ -629,6 +654,7 @@ const closeNutritionInfo = document.getElementById("closeNutritionInfo");
 const aboutInfoBtn = document.getElementById("aboutInfoBtn");
 const aboutInfoPage = document.getElementById("aboutInfoPage");
 const closeAboutInfo = document.getElementById("closeAboutInfo");
+
 
 let activeCategory = "all";
 let searchTerm = "";
@@ -891,6 +917,7 @@ function openSheet(product) {
   document.getElementById("addCartBtn").addEventListener("click", () => addToCart(product));
 }
 
+
 function closeSheet() {
   backdrop.classList.remove("show");
   bottomSheet.classList.remove("open");
@@ -906,6 +933,8 @@ function addToCart(product) {
   }
 
   updateCartCount();
+  showCartToast();
+  highlightReceiptButton();
 }
 
 function renderCartPage() {
@@ -977,6 +1006,11 @@ function closeCart() {
 function openSimpleReceipt() {
   if (cartItems.length === 0) return;
 
+    if (!selectedTable) {
+    tableWarning.classList.add("show");
+    return;}
+  
+
   simpleReceiptList.innerHTML = cartItems.map((item) => {
     const lineTotal = getPriceNumber(item.price) * item.quantity;
 
@@ -993,6 +1027,7 @@ function openSimpleReceipt() {
 
   const total = cartItems.reduce((sum, item) => sum + getPriceNumber(item.price) * item.quantity, 0);
   simpleReceiptTotal.textContent = `₺${total}`;
+  document.querySelector(".receipt-subtitle").textContent = `Sipariş fişi · Masa ${selectedTable}`;
   simpleReceiptPage.classList.add("show");
 }
 
@@ -1075,3 +1110,75 @@ closeAboutInfo.addEventListener("click", closeAllInfoPages);
 updateCartCount();
 updateCategoryCounts();
 renderProducts();
+
+
+window.addEventListener("load", () => {
+  const firstCard = document.querySelector(".menu-item");
+
+  if (firstTip && menuDim && firstCard) {
+    menuDim.classList.add("show");
+    firstCard.classList.add("demo-focus");
+  }
+
+  function closeFirstTip() {
+    if (firstTip) firstTip.classList.add("hide");
+    if (menuDim) menuDim.classList.remove("show");
+    if (firstCard) firstCard.classList.remove("demo-focus");
+
+    document.removeEventListener("click", closeFirstTip);
+    document.removeEventListener("touchstart", closeFirstTip);
+  }
+
+  document.addEventListener("click", closeFirstTip);
+  document.addEventListener("touchstart", closeFirstTip);
+});
+
+function showCartToast() {
+  if (!cartToast) return;
+
+  cartToast.classList.add("show");
+
+  setTimeout(() => {
+    cartToast.classList.remove("show");
+  }, 1400);
+}
+
+function highlightReceiptButton() {
+  if (!receiptToggle) return;
+
+  receiptToggle.classList.add("cart-attention");
+}
+
+function updateSelectedTableFromWheel() {
+  const itemHeight = 46;
+  const index = Math.round(tableWheel.scrollTop / itemHeight);
+  const buttons = tableWheel.querySelectorAll("button");
+  const activeButton = buttons[index];
+
+  if (!activeButton) return;
+
+  selectedTable = activeButton.dataset.table;
+  tableWarning.classList.remove("show");
+}
+
+tableWheel.addEventListener("scroll", () => {
+  updateSelectedTableFromWheel();
+});
+
+tableWheel.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (!button) return;
+
+  button.scrollIntoView({
+    block: "center",
+    behavior: "smooth"
+  });
+
+  setTimeout(updateSelectedTableFromWheel, 250);
+});
+panelPageBtn.addEventListener("click", () => {
+  window.location.href = "panel.html";
+});
+window.addEventListener("DOMContentLoaded", () => {
+    document.body.classList.add("page-enter");
+});

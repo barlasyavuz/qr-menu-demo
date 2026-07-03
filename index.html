@@ -10,6 +10,10 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="cart-toast" id="cartToast">
+  Sepete eklendi
+</div>
+<div class="menu-dim" id="menuDim"></div>
 
   <div class="splash" id="splash">
     <div class="splash-pattern"></div>
@@ -41,6 +45,7 @@
             <path d="M9 16h4" />
           </svg>
           <span class="cart-count" id="cartCount">0</span>
+          <span class="cart-hint" id="cartHint">Fişe git</span>
         </button>
 
         <button class="icon-button" type="button" id="searchToggle" aria-label="Ara">
@@ -67,6 +72,20 @@
       <button class="category-btn" data-category="Klasik İçecekler">İçecekler</button>
       <button class="category-btn" data-category="Şarap Eşleşmeleri">Şarap</button>
     </nav>
+    <div class="first-tip" id="firstTip">
+  <span class="tip-hand" aria-hidden="true">
+  <svg viewBox="0 0 24 24">
+    <path d="M8 13.5V7.2a1.6 1.6 0 0 1 3.2 0v5.3" />
+    <path d="M11.2 12.5V5.8a1.6 1.6 0 0 1 3.2 0v6.7" />
+    <path d="M14.4 12.8V7.4a1.6 1.6 0 0 1 3.2 0v7.1" />
+    <path d="M17.6 14.5v-3.2a1.6 1.6 0 0 1 3.2 0v4.1c0 4.1-2.8 6.6-6.7 6.6h-1.5c-2.2 0-3.7-.8-5.1-2.5L4 15.3a1.7 1.7 0 0 1 2.5-2.3l2.2 2.2" />
+  </svg>
+</span>
+  <div>
+    <strong>Ürüne dokunun</strong>
+    <p>Alerjen, içerik ve enerji bilgilerini görüntüleyin.</p>
+  </div>
+</div>
 
     <section class="menu-list" id="menuList"></section>
 
@@ -89,7 +108,7 @@
     <button class="side-menu-link" type="button" id="allergenInfoBtn">Alerjen Bilgilendirmesi</button>
     <button class="side-menu-link" type="button" id="nutritionInfoBtn">Beslenme Bilgilendirmesi</button>
     <button class="side-menu-link" type="button" id="aboutInfoBtn">Restoran Hakkında</button>
-    <button class="side-menu-link" type="button">QR MEMÜ</button>
+    <button class="side-menu-link" type="button" id=panelPageBtn>Menü Performans Paneli #Demo, Gerçek kullanımda misafire görünmez.</button>
   </section>
 
   <section class="info-page" id="allergenInfoPage">
@@ -209,6 +228,30 @@
     <div class="cart-page-list" id="cartPageList"></div>
 
     <div class="cart-page-bottom">
+      <div class="table-select-box">
+
+        <div class="table-picker">
+  <p>Masa numaranızı ayarlayın:</p>
+
+  <div class="table-wheel" id="tableWheel">
+    <button type="button" data-table="">-</button>
+    <button type="button" data-table="1">1</button>
+    <button type="button" data-table="2">2</button>
+    <button type="button" data-table="3">3</button>
+    <button type="button" data-table="4">4</button>
+    <button type="button" data-table="5">5</button>
+    <button type="button" data-table="6">6</button>
+    <button type="button" data-table="7">7</button>
+    <button type="button" data-table="8">8</button>
+    <button type="button" data-table="9">9</button>
+    <button type="button" data-table="10">10</button>
+  </div>
+</div>
+
+<div class="table-warning" id="tableWarning">
+  Önce masa numaranızı seçin.
+</div>
+</div>
       <button class="convert-receipt-btn" type="button" id="convertReceiptBtn">Fişe dönüştür</button>
       <div class="cart-page-total">
         <span>Toplam</span>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÖK | İşletme Paneli</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<button class="ai-float-btn" id="aiFloatBtn" type="button" aria-label="Menüzen AI">
+  <img src="assets/menuzen-ai.png" alt="">
+</button>
+
+<section class="ai-chat-panel" id="aiChatPanel">
+  <div class="ai-chat-head">
+    <div class="ai-brand-head">
+      <img src="assets/menuzen-ai-text.png" alt="Menüzen AI">
+      <p>Menü performansı asistanı</p>
+    </div>
+    <button type="button" id="closeAiChat">×</button>
+  </div>
+
+  <div class="ai-chat-body">
+    <div class="ai-welcome">
+      <img src="assets/menuzen-ai.png" alt="">
+      <div class="ai-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Merhaba, ben MENÜZEN AI.</h3>
+      <p>Menünüzü optimize etmenize, yorumları analiz etmenize ve daha iyi kararlar almanıza yardımcı oluyorum.</p>
+    </div>
+
+    <div class="ai-quick-actions">
+      <button>Bu ayı özetle</button>
+      <button>Yorumları analiz et</button>
+      <button>Menüde neyi öne çıkarayım?</button>
+      <button>Şikâyetleri çıkar</button>
+      <button>Hızlı öneri ver</button>
+    </div>
+
+    <div class="ai-date">Bugün</div>
+
+    <div class="ai-message user">
+      Yorumları analiz et, müşteriler en çok neyi beğeniyor, neyi geliştirmemiz gerekiyor?
+    </div>
+
+    <div class="ai-bot-row">
+      <img src="assets/menuzen-ai.png" alt="" class="ai-avatar">
+      <div class="ai-message bot">
+        Son 1.248 siparişe ait yorumları inceledim. Olumlu geri bildirimlerin büyük kısmı yemek kalitesi, lezzet ve sunum ile ilgili.
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-chat-input">
+    <input type="text" placeholder="Bir şey sorun...">
+    <button type="button">→</button>
+  </div>
+</section>
+<body>
+
+  <aside class="sidebar">
+<div class="brand">
+  <img src="assets/kok-logo.png" alt="KÖK Logo" class="brand-logo">
+   <div class="brand-name">Kök</div>
+</div>
+
+    <div class="venue-card">
+      <div>
+        <strong>KÖK Fine Dining</strong>
+        <span>Bebek İstanbul</span>
+      </div>
+      <span>⌄</span>
+    </div>
+
+    <nav class="side-nav">
+      <a href="panel.html">Panel</a>
+      <a href="menu.html">Menü</a>
+      <a class="active" href="products.html">Ürünler</a>
+      <a href="feedback.html">Geri Bildirimler</a>
+      <a href="tables.html">Masalar</a>
+      <a href="reports.html">Raporlar</a>
+      <a href="settings.html">Ayarlar</a>
+    </nav>
+
+    <div class="qr-card">
+      <strong>QR Menü’nüzü görüntüleyin</strong>
+      <p>Misafirlerin gördüğü menüyü önizleyin.</p>
+      <button>→</button>
+    </div>
+
+    <div class="owner-card">
+      <img src="assets/kok-logo.png" alt="KÖK" class="owner-logo">
+      <div>
+        <strong>Kök Fine Dining</strong>
+        <span>İşletme Sahibi</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="dashboard">
+  <header class="topbar">
+    <div>
+      <h1>Ürün Kartları</h1>
+      <p>Ürün detaylarını, görselleri ve bilgi alanlarını düzenleyin.</p>
+    </div>
+
+    <div class="top-actions">
+      <button>20 Mayıs – 26 Mayıs 2025</button>
+      <button>Filtrele</button>
+      <button class="green-btn">+ Yeni Ürün Ekle</button>
+    </div>
+  </header>
+
+  <section class="products-layout">
+    <div class="products-main">
+      <div class="product-toolbar">
+        <div class="tabs">
+          <button class="active">Tümü <span>23</span></button>
+          <button>Aktif <span>19</span></button>
+          <button>Pasif <span>4</span></button>
+          <button>Kategoriler ⌄</button>
+        </div>
+
+        <div class="search-sort">
+          <input type="text" placeholder="Ürün ara..." />
+          <button>Sırala: Popülerlik ⌄</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card selected">
+          <img src="assets/bonfile.jpg" alt="">
+          <div class="product-card-body">
+            <div>
+              <h3>Bonfile</h3>
+              <strong>675 ₺</strong>
+            </div>
+            <p>Izgara</p>
+            <div class="product-metrics">
+              <span>İçerik <b>7</b></span>
+              <span>Alerjen <b>3</b></span>
+              <span>Kalori <b>650 kcal</b></span>
+            </div>
+          </div>
+          <em>Aktif</em>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/enginar-carpaccio.jpg" alt="">
+          <div class="product-card-body">
+            <div>
+              <h3>Enginar Carpaccio</h3>
+              <strong>340 ₺</strong>
+            </div>
+            <p>Makarna</p>
+            <div class="product-metrics">
+              <span>İçerik <b>4</b></span>
+              <span>Alerjen <b>1</b></span>
+              <span>Kalori <b>260 kcal</b></span>
+            </div>
+          </div>
+          <em>Aktif</em>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/lavanta-lemonade.jpg" alt="">
+          <div class="product-card-body">
+            <div>
+              <h3>Lavanta Lemonade</h3></h3>
+              <strong>190 ₺</strong>
+            </div>
+            <p>Kokteyl</p>
+            <div class="product-metrics">
+              <span>İçerik <b>3</b></span>
+              <span>Alerjen <b>0</b></span>
+              <span>Kalori <b>120 kcal</b></span>
+            </div>
+          </div>
+          <em>Aktif</em>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/passion-cooler.jpg" alt="">
+          <div class="product-card-body">
+            <div>
+              <h3>Passion Cooler</h3>
+              <strong>215 ₺</strong>
+            </div>
+            <p>Kokteyl</p>
+            <div class="product-metrics">
+              <span>İçerik <b>3</b></span>
+              <span>Alerjen <b>0</b></span>
+              <span>Kalori <b>135 kcal</b></span>
+            </div>
+          </div>
+          <em>Aktif</em>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/somon.jpg" alt="">
+          <div class="product-card-body">
+            <div>
+              <h3>Somon Izgara</h3>
+              <strong>550 ₺</strong>
+            </div>
+            <p>Izgara</p>
+            <div class="product-metrics">
+              <span>İçerik <b>10</b></span>
+              <span>Alerjen <b>2</b></span>
+              <span>Kalori <b>560 kcal</b></span>
+            </div>
+          </div>
+          <em>Aktif</em>
+        </article>
+
+        <article class="add-product-card">
+          <div>+</div>
+          <h3>Yeni Ürün Ekle</h3>
+          <p>Menünüze yeni bir ürün eklemek için tıklayın.</p>
+        </article>
+      </div>
+    </div>
+
+    <aside class="product-editor panel-card">
+      <div class="editor-head">
+        <div>
+          <h2>Bonfile</h2>
+          <span>Aktif</span>
+        </div>
+        <button>×</button>
+      </div>
+
+      <label>
+        Ürün Adı
+        <input type="text" value="Bonfile">
+      </label>
+
+      <label>
+        Açıklama
+        <textarea>Demi-glace sos, mevsim sebzeleri ve patates püresi.</textarea>
+      </label>
+
+      <div class="tag-section">
+        <h4>İçerik Bilgisi</h4>
+        <div class="tags">
+          <span>Izgara Tavuk</span>
+          <span>Kinoa</span>
+          <span>Tatlı Patates</span>
+          <span>Edamame</span>
+          <span>Avokado</span>
+          <span>+9</span>
+        </div>
+      </div>
+
+      <div class="tag-section">
+        <h4>Alerjen Etiketleri</h4>
+        <div class="tags">
+          <span>Süt Ürünleri</span>
+          <span>Susam</span>
+          <span>Soya</span>
+          <button>+ Etiket Ekle</button>
+        </div>
+      </div>
+
+      <div class="editor-row">
+        <label>
+          Kalori
+          <input type="text" value="650 kcal">
+        </label>
+
+        <label>
+          Fiyat
+          <input type="text" value="675 ₺">
+        </label>
+      </div>
+
+      <div class="visibility-row">
+        <i></i>
+        <span>Ürün menüde görünsün</span>
+      </div>
+
+      <button class="save-btn">Kaydet</button>
+      <button class="cancel-btn">Vazgeç</button>
+    </aside>
+  </section>
+
+</main>
+  <script src="menuzen-data.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÖK | İşletme Paneli</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<button class="ai-float-btn" id="aiFloatBtn" type="button" aria-label="Menüzen AI">
+  <img src="assets/menuzen-ai.png" alt="">
+</button>
+
+<section class="ai-chat-panel" id="aiChatPanel">
+  <div class="ai-chat-head">
+    <div class="ai-brand-head">
+      <img src="assets/menuzen-ai-text.png" alt="Menüzen AI">
+      <p>Menü performansı asistanı</p>
+    </div>
+    <button type="button" id="closeAiChat">×</button>
+  </div>
+
+  <div class="ai-chat-body">
+    <div class="ai-welcome">
+      <img src="assets/menuzen-ai.png" alt="">
+      <div class="ai-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Merhaba, ben MENÜZEN AI.</h3>
+      <p>Menünüzü optimize etmenize, yorumları analiz etmenize ve daha iyi kararlar almanıza yardımcı oluyorum.</p>
+    </div>
+
+    <div class="ai-quick-actions">
+      <button>Bu ayı özetle</button>
+      <button>Yorumları analiz et</button>
+      <button>Menüde neyi öne çıkarayım?</button>
+      <button>Şikâyetleri çıkar</button>
+      <button>Hızlı öneri ver</button>
+    </div>
+
+    <div class="ai-date">Bugün</div>
+
+    <div class="ai-message user">
+      Yorumları analiz et, müşteriler en çok neyi beğeniyor, neyi geliştirmemiz gerekiyor?
+    </div>
+
+    <div class="ai-bot-row">
+      <img src="assets/menuzen-ai.png" alt="" class="ai-avatar">
+      <div class="ai-message bot">
+        Son 1.248 siparişe ait yorumları inceledim. Olumlu geri bildirimlerin büyük kısmı yemek kalitesi, lezzet ve sunum ile ilgili.
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-chat-input">
+    <input type="text" placeholder="Bir şey sorun...">
+    <button type="button">→</button>
+  </div>
+</section>
+<body>
+
+  <aside class="sidebar">
+<div class="brand">
+  <img src="assets/kok-logo.png" alt="KÖK Logo" class="brand-logo">
+   <div class="brand-name">Kök</div>
+</div>
+
+    <div class="venue-card">
+      <div>
+        <strong>KÖK Fine Dining</strong>
+        <span>Bebek, İstanbul</span>
+      </div>
+      <span>⌄</span>
+    </div>
+
+    <nav class="side-nav">
+      <a href="panel.html">Panel</a>
+      <a href="menu.html">Menü</a>
+      <a href="products.html">Ürünler</a>
+      <a href="feedback.html">Geri Bildirimler</a>
+      <a href="tables.html">Masalar</a>
+      <a class="active" href="reports.html">Raporlar</a>
+      <a href="settings.html">Ayarlar</a>
+    </nav>
+
+    <div class="qr-card">
+      <strong>QR Menü’nüzü görüntüleyin</strong>
+      <p>Misafirlerin gördüğü menüyü önizleyin.</p>
+      <button>→</button>
+    </div>
+
+    <div class="owner-card">
+      <img src="assets/kok-logo.png" alt="KÖK" class="owner-logo">
+      <div>
+        <strong>Kök Fine Dining</strong>
+        <span>İşletme Sahibi</span>
+      </div>
+    </div>
+  </aside>
+
+ <main class="dashboard">
+  <header class="topbar">
+    <div>
+      <h1>Raporlar</h1>
+      <p>Haftalık ve aylık işletme özetlerini inceleyin.</p>
+    </div>
+
+    <div class="top-actions">
+      <button>20 Mayıs – 26 Mayıs 2025</button>
+      <button>Filtrele</button>
+      <button class="green-btn">↓ Dışa Aktar</button>
+    </div>
+  </header>
+
+  <section class="stats-grid reports-stats">
+    <div class="stat-card">
+      <span class="icon green">☰</span>
+      <div>
+        <p>Toplam Sipariş</p>
+        <h2>352</h2>
+        <small>↗ %12.6 geçen haftaya göre</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <span class="icon amber">₺</span>
+      <div>
+        <p>Toplam Gelir</p>
+        <h2>109.450 ₺</h2>
+        <small>↗ %18.7 geçen haftaya göre</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <span class="icon green">◎</span>
+      <div>
+        <p>Ortalama Sipariş Tutarı</p>
+        <h2>311 ₺</h2>
+        <small>↗ %5.3 geçen haftaya göre</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <span class="icon amber">☆</span>
+      <div>
+        <p>Ortalama Puan</p>
+        <h2>4.3 <em>/ 5</em></h2>
+        <small>↗ %0.4 geçen haftaya göre</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="reports-grid">
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>En Çok Görüntülenen Ürünler</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <div class="report-list">
+        <div><span>1 Bonfile</span><i><em style="width:94%"></em></i><b>1.254</b></div>
+        <div><span>2 Somon Izgara</span><i><em style="width:80%"></em></i><b>1.032</b></div>
+        <div><span>3 Karides Güveç</span><i><em style="width:69%"></em></i><b>892</b></div>
+        <div><span>4 Cheesecake</span><i><em style="width:58%"></em></i><b>745</b></div>
+        <div><span>5 Burger</span><i><em style="width:48%"></em></i><b>612</b></div>
+      </div>
+
+      <div class="report-note">Toplam görüntüleme: <b>5.033</b> · ↗ %15.2</div>
+    </div>
+
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>En Çok Beğenilen Ürünler</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <div class="report-list">
+        <div><span>1 Bonfile</span><i><em style="width:96%"></em></i><b>4.8 ★</b></div>
+        <div><span>2 Somon Izgara</span><i><em style="width:94%"></em></i><b>4.7 ★</b></div>
+        <div><span>3 Trüf Risotto</span><i><em style="width:92%"></em></i><b>4.6 ★</b></div>
+        <div><span>4 Cheesecake</span><i><em style="width:86%"></em></i><b>4.3 ★</b></div>
+        <div><span>5 Karides Güveç</span><i><em style="width:84%"></em></i><b>4.2 ★</b></div>
+      </div>
+
+      <div class="report-note">Ortalama puan: <b>4.2 / 5</b> · ↗ %0.3</div>
+    </div>
+
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>Düşük Puan Alan Ürünler</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <div class="report-list danger">
+        <div><span>1 Burger</span><i><em style="width:58%"></em></i><b>2.9 ★</b></div>
+        <div><span>2 Karidesli Linguine</span><i><em style="width:62%"></em></i><b>3.1 ★</b></div>
+        <div><span>3 Vegan Bowl</span><i><em style="width:64%"></em></i><b>3.2 ★</b></div>
+        <div><span>4 Cheesecake</span><i><em style="width:64%"></em></i><b>3.2 ★</b></div>
+        <div><span>5 Trüf Makarna</span><i><em style="width:66%"></em></i><b>3.3 ★</b></div>
+      </div>
+
+      <div class="report-note danger-note">İyileştirme fırsatı olan 5 ürün</div>
+    </div>
+
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>Alerjen Uyarı Yoğunluğu</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <div class="allergen-report">
+        <div class="donut">
+          <span>Toplam<br><b>1.248</b></span>
+        </div>
+
+        <div class="allergen-lines">
+          <p><span>Gluten</span><b>%32</b></p>
+          <p><span>Süt Ürünleri</span><b>%27</b></p>
+          <p><span>Kabuklu Deniz Ürünleri</span><b>%18</b></p>
+          <p><span>Kuruyemiş</span><b>%13</b></p>
+          <p><span>Diğer</span><b>%10</b></p>
+        </div>
+      </div>
+
+      <div class="report-note">QR menüde alerjen filtresi en çok gluten için kullanıldı.</div>
+    </div>
+
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>Geri Bildirim Trendi</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <div class="trend-card">
+        <svg viewBox="0 0 400 160" preserveAspectRatio="none">
+          <polyline class="trend-line-soft"
+            points="0,110 65,72 130,86 195,60 260,95 325,78 400,82" />
+          <polyline class="trend-line-main"
+            points="0,110 65,72 130,86 195,60 260,95 325,78 400,82" />
+        </svg>
+
+        <div class="trend-labels">
+          <span>20 May</span><span>21 May</span><span>22 May</span>
+          <span>24 May</span><span>25 May</span><span>26 May</span>
+        </div>
+      </div>
+
+      <div class="report-summary-row">
+        <p>Ortalama Puan <b>4.3 / 5</b></p>
+        <p>Toplam Yorum <b>128</b></p>
+      </div>
+    </div>
+
+    <div class="panel-card report-card">
+      <div class="card-head">
+        <h3>Haftalık Özet</h3>
+        <button>Bu Hafta⌄</button>
+      </div>
+
+      <table class="weekly-table">
+        <tr><td>Toplam Sipariş</td><td>352</td><td>↗ %12.6</td></tr>
+        <tr><td>Toplam Gelir</td><td>109.450 ₺</td><td>↗ %18.7</td></tr>
+        <tr><td>Ortalama Sipariş Tutarı</td><td>311 ₺</td><td>↗ %5.3</td></tr>
+        <tr><td>Yeni Ürün Görüntüleme</td><td>5.033</td><td>↗ %15.2</td></tr>
+        <tr><td>Yeni Yorum</td><td>128</td><td>↗ %14.6</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <div class="report-insight">
+    <div>
+      <strong>Veri İçgörüsü</strong>
+      <p>Bonfile ve Somon Izgara yüksek ilgi ve memnuniyet almaya devam ediyor. Burger için gelen düşük puanlar porsiyon ve ekmek kalitesiyle ilişkili görünüyor.</p>
+    </div>
+    <button>Detaylı Analizi Görüntüle →</button>
+  </div>
+</main>
+  <script src="menuzen-data.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

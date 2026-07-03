@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÖK | İşletme Paneli</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<button class="ai-float-btn" id="aiFloatBtn" type="button" aria-label="Menüzen AI">
+  <img src="assets/menuzen-ai.png" alt="">
+</button>
+
+<section class="ai-chat-panel" id="aiChatPanel">
+  <div class="ai-chat-head">
+    <div class="ai-brand-head">
+      <img src="assets/menuzen-ai-text.png" alt="Menüzen AI">
+      <p>Menü performansı asistanı</p>
+    </div>
+    <button type="button" id="closeAiChat">×</button>
+  </div>
+
+  <div class="ai-chat-body">
+    <div class="ai-welcome">
+      <img src="assets/menuzen-ai.png" alt="">
+      <div class="ai-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Merhaba, ben MENÜZEN AI.</h3>
+      <p>Menünüzü optimize etmenize, yorumları analiz etmenize ve daha iyi kararlar almanıza yardımcı oluyorum.</p>
+    </div>
+
+    <div class="ai-quick-actions">
+      <button>Bu ayı özetle</button>
+      <button>Yorumları analiz et</button>
+      <button>Menüde neyi öne çıkarayım?</button>
+      <button>Şikâyetleri çıkar</button>
+      <button>Hızlı öneri ver</button>
+    </div>
+
+    <div class="ai-date">Bugün</div>
+
+    <div class="ai-message user">
+      Yorumları analiz et, müşteriler en çok neyi beğeniyor, neyi geliştirmemiz gerekiyor?
+    </div>
+
+    <div class="ai-bot-row">
+      <img src="assets/menuzen-ai.png" alt="" class="ai-avatar">
+      <div class="ai-message bot">
+        Son 1.248 siparişe ait yorumları inceledim. Olumlu geri bildirimlerin büyük kısmı yemek kalitesi, lezzet ve sunum ile ilgili.
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-chat-input">
+    <input type="text" placeholder="Bir şey sorun...">
+    <button type="button">→</button>
+  </div>
+</section>
+<body>
+
+  <aside class="sidebar">
+<div class="brand">
+  <img src="assets/kok-logo.png" alt="KÖK Logo" class="brand-logo">
+   <div class="brand-name">Kök</div>
+</div>
+
+    <div class="venue-card">
+      <div>
+        <strong>Kök Fine Dining</strong>
+        <span>Bebek, İstanbul</span>
+      </div>
+      <span>⌄</span>
+    </div>
+
+    <nav class="side-nav">
+      <a href="panel.html">Panel</a>
+      <a href="menu.html">Menü</a>
+      <a href="products.html">Ürünler</a>
+      <a href="feedback.html">Geri Bildirimler</a>
+      <a href="tables.html">Masalar</a>
+      <a href="reports.html">Raporlar</a>
+      <a class="active" href="settings.html">Ayarlar</a>
+    </nav>
+
+    <div class="qr-card">
+      <strong>QR Menü’nüzü görüntüleyin</strong>
+      <p>Misafirlerin gördüğü menüyü önizleyin.</p>
+      <button>→</button>
+    </div>
+
+    <div class="owner-card">
+      <img src="assets/kok-logo.png" alt="KÖK" class="owner-logo">
+      <div>
+        <strong>Kök Fine Dining</strong>
+        <span>İşletme Sahibi</span>
+      </div>
+    </div>
+  </aside>
+
+ <main class="dashboard">
+  <header class="topbar">
+    <div>
+      <h1>Ayarlar</h1>
+      <p>İşletme bilgilerinizi ve menü ayarlarınızı yönetin.</p>
+    </div>
+
+    <div class="top-actions">
+      <button>20 Mayıs – 26 Mayıs 2025</button>
+      <button>Filtrele</button>
+      <button class="green-btn">✓ Kaydet</button>
+    </div>
+  </header>
+
+  <section class="settings-layout">
+    <div class="settings-main">
+      <div class="panel-card settings-card">
+        <h3>İşletme Bilgileri</h3>
+
+        <label>
+          İşletme Adı
+          <input type="text" value="KÖK Fine Dining">
+        </label>
+
+        <label>
+          Adres
+          <input type="text" value="Nisbetiye Mah. Aytar Cad. No:12 Beşiktaş, İstanbul">
+        </label>
+
+        <div class="logo-upload">
+          <div class="logo-box">
+            <img src="assets/kok-logo.png" alt="">
+            <strong>KÖK</strong>
+          </div>
+
+          <div>
+            <h4>Logonuzu yükleyin</h4>
+            <p>JPG, PNG veya SVG. Önerilen boyut: 512×512px</p>
+            <button>Logo Değiştir</button>
+          </div>
+
+          <button class="delete-logo">⌫</button>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+        <div class="panel-card settings-small-card">
+          <h3>Tema Rengi</h3>
+          <div class="color-dots">
+            <span style="background:#1f7a34"></span>
+            <span class="selected" style="background:#4f8547"></span>
+            <span style="background:#86b77a"></span>
+            <span style="background:#2b8aa0"></span>
+            <span style="background:#4f59a8"></span>
+            <span style="background:#8c55b5"></span>
+            <span style="background:#ec5b66"></span>
+            <span style="background:#f28c20"></span>
+            <span style="background:#bfc3c0"></span>
+          </div>
+        </div>
+
+        <div class="panel-card settings-small-card">
+          <h3>Para Birimi</h3>
+          <select>
+            <option>TRY — Türk Lirası (₺)</option>
+            <option>EUR — Euro (€)</option>
+            <option>USD — Amerikan Doları ($)</option>
+          </select>
+        </div>
+
+        <div class="panel-card settings-small-card">
+          <h3>Dil</h3>
+          <select>
+            <option>Türkçe</option>
+            <option>English</option>
+            <option>Deutsch</option>
+          </select>
+        </div>
+
+        <div class="panel-card settings-small-card setting-toggle-card">
+          <div>
+            <h3>QR Görünürlüğü</h3>
+            <p>QR menü müşteriler tarafından görüntülenebilir.</p>
+          </div>
+          <div class="toggle active"></div>
+          <strong>Açık</strong>
+        </div>
+      </div>
+
+      <div class="panel-card team-card">
+        <div class="card-head">
+          <h3>Ekip Üyeleri</h3>
+          <button>+ Üye Davet Et</button>
+        </div>
+
+        <table class="team-table">
+          <tbody>
+            <tr>
+              <td><span class="member-avatar green-avatar">EA</span>Emre Aydın <b>Siz</b></td>
+              <td>emre.aydin@kokfinedining.com</td>
+              <td><button>İşletme Sahibi⌄</button></td>
+              <td><i class="dot green-dot"></i>Aktif</td>
+              <td>...</td>
+            </tr>
+
+            <tr>
+              <td><span class="member-avatar purple-avatar">BA</span>Büşra Aksoy</td>
+              <td>busra.aksoy@kokfinedining.com</td>
+              <td><button>Yönetici⌄</button></td>
+              <td><i class="dot green-dot"></i>Aktif</td>
+              <td>...</td>
+            </tr>
+
+            <tr>
+              <td><span class="member-avatar blue-avatar">YK</span>Yiğit Karaca</td>
+              <td>yigit.karaca@kokfinedining.com</td>
+              <td><button>Editör⌄</button></td>
+              <td><i class="dot green-dot"></i>Aktif</td>
+              <td>...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <aside class="settings-side">
+      <div class="panel-card preview-card">
+        <h3>Önizleme</h3>
+        <p>Müşterilerinizin göreceği görünüm.</p>
+
+        <div class="phone-preview">
+          <div class="preview-logo">
+            <img src="assets/kok-logo.png" alt="">
+            
+          </div>
+
+          <h3>KÖK Fine Dining</h3>
+          <p>Bebek, Cevdet Paşa Cd. 1, 34342 Beşiktaş/İstanbul<br>Bebek, İstanbul</p>
+
+          <span class="preview-badge">✓ QR Menü Aktif</span>
+
+  
+<div class="qr-preview-area">
+  <img 
+    class="preview-qr-img"
+    src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fbarlasyavuz.github.io%2Fqr-menu-demo%2F"
+    alt="QR Menü Kodu">
+
+  <p class="preview-message">Teşekkür ederiz, afiyet olsun!</p>
+</div>
+
+<div class="message-options">
+  <button>Afiyet olsun!</button>
+  <button>Menünüz hazır.</button>
+  <button>QR menünüz aktif.</button>
+</div>
+
+<label class="custom-message">
+  Özel mesaj
+  <input type="text" value="Teşekkür ederiz, afiyet olsun!">
+</label>
+
+          <button class="print-qr-btn">QR’ı Bastır</button>
+        </div>
+      </div>
+
+      <div class="panel-card system-card">
+        <h3>Sistem Bilgileri</h3>
+
+        <p><span>Hesap Oluşturma</span><b>12 Mart 2025</b></p>
+        <p><span>Son Güncelleme</span><b>Bugün 14:32</b></p>
+        <p><span>Aktif Menü</span><b>Ana Menü</b></p>
+        <p><span>Toplam Ürün</span><b>53 ürün</b></p>
+        <p><span>Aktif Kategori</span><b>8 kategori</b></p>
+      </div>
+
+      <button class="discard-btn">Değişiklikleri İptal Et</button>
+    </aside>
+  </section>
+</main>
+  <script src="menuzen-data.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

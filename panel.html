@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÖK | İşletme Paneli</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+
+<button class="ai-float-btn" id="aiFloatBtn" type="button" aria-label="Menüzen AI">
+  <img src="assets/menuzen-ai.png" alt="">
+</button>
+
+<section class="ai-chat-panel" id="aiChatPanel">
+  <div class="ai-chat-head">
+    <div class="ai-brand-head">
+      <img src="assets/menuzen-ai-text.png" alt="Menüzen AI">
+      <p>Menü performansı asistanı</p>
+    </div>
+    <button type="button" id="closeAiChat">×</button>
+  </div>
+
+  <div class="ai-chat-body">
+    <div class="ai-welcome">
+      <img src="assets/menuzen-ai.png" alt="">
+      <div class="ai-dots">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Merhaba, ben MENÜZEN AI.</h3>
+      <p>Menünüzü optimize etmenize, yorumları analiz etmenize ve daha iyi kararlar almanıza yardımcı oluyorum.</p>
+    </div>
+
+    <div class="ai-quick-actions">
+      <button>Bu ayı özetle</button>
+      <button>Yorumları analiz et</button>
+      <button>Menüde neyi öne çıkarayım?</button>
+      <button>Şikâyetleri çıkar</button>
+      <button>Hızlı öneri ver</button>
+    </div>
+
+    <div class="ai-date">Bugün</div>
+
+    <div class="ai-message user">
+      Yorumları analiz et, müşteriler en çok neyi beğeniyor, neyi geliştirmemiz gerekiyor?
+    </div>
+
+    <div class="ai-bot-row">
+      <img src="assets/menuzen-ai.png" alt="" class="ai-avatar">
+      <div class="ai-message bot">
+        Son 1.248 siparişe ait yorumları inceledim. Olumlu geri bildirimlerin büyük kısmı yemek kalitesi, lezzet ve sunum ile ilgili.
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-chat-input">
+    <input type="text" placeholder="Bir şey sorun...">
+    <button type="button">→</button>
+  </div>
+</section>
+<body>
+
+  <aside class="sidebar">
+
+<div class="brand">
+  <img src="assets/kok-logo.png" alt="KÖK Logo" class="brand-logo">
+   <div class="brand-name">Kök</div>
+</div>
+
+    <div class="venue-card">
+      <div>
+        <strong>KÖK Fine Dining</strong>
+        <span>Bebek, İstanbul</span>
+      </div>
+      <span>⌄</span>
+    </div>
+
+    <nav class="side-nav">
+      <a class="active" href="#">Panel</a>
+      <a href="menu.html">Menü</a>
+      <a href="products.html">Ürünler</a>
+      <a href="feedback.html">Geri Bildirimler</a>
+      <a href="tables.html">Masalar</a>
+      <a href="reports.html">Raporlar</a>
+      <a href="settings.html">Ayarlar</a>
+    </nav>
+
+<a class="qr-card" href="https://barlasyavuz.github.io/qr-menu-demo/" target="_blank">
+  <strong>QR Menü’nüzü görüntüleyin</strong>
+  <p>Misafirlerin gördüğü menüyü önizleyin.</p>
+  <span class="qr-arrow">→</span>
+</a>
+    <div class="owner-card">
+  <img src="assets/kok-logo.png" alt="KÖK" class="owner-logo">
+  <div>
+    <strong>Kök Fine Dining</strong>
+    <span>İşletme Sahibi</span>
+  </div>
+</div>
+  </aside>
+
+  <main class="dashboard">
+    <header class="topbar">
+      <div>
+        <h1>İşletme Paneli</h1>
+        <p>Misafir geri bildirimleri, ürün performansı ve alerjen değerlendirmeleri tek panelde takip edilir.</p>
+      </div>
+
+      <div class="top-actions">
+        <button>20 Mayıs – 26 Mayıs 2025</button>
+        <button>Filtrele</button>
+        <button class="green-btn">↓</button>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="icon green">☰</span>
+        <div>
+          <p>Bugün Gelen Geri Bildirim</p>
+          <h2>18</h2>
+          <small>↗ %12 dünden fazla</small>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="icon amber">☆</span>
+        <div>
+          <p>Ortalama Puan</p>
+          <h2>4.3 <em>/ 5</em></h2>
+          <small>↗ %0.4 geçen haftaya göre</small>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="icon green">🏆</span>
+        <div>
+          <p>En Çok Yorum Alan Ürün</p>
+          <h2>Tavuk Bowl</h2>
+          <small>Toplam 32 yorum</small>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="icon red">⚠</span>
+        <div>
+          <p>Alerjen Bilgisi Yetersiz</p>
+          <h2>Karidesli Linguine</h2>
+          <small>5 olumsuz geri bildirim</small>
+        </div>
+      </div>
+    </section>
+    <section class="content-grid">
+  <div class="panel-card feedback-table-card">
+    <div class="card-head">
+      <h3>Ürün Bazlı Geri Bildirimler</h3>
+      <button>Tümünü Gör ›</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Ürün</th>
+          <th>Puan</th>
+          <th>Masa</th>
+          <th>Tarih</th>
+          <th>Yorum</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><img class="food-img" src="assets/bonfile.jpg" alt="">Bonfile</td>
+          <td>4.8 ★</td>
+          <td>7</td>
+          <td>Bugün 14:32</td>
+          <td>Lezzet iyi, porsiyon biraz küçük.</td>
+        </tr>
+        <tr>
+          <td><img class="food-img" src="assets/tiramisu.jpg" alt="">Tiramisu</td>
+          <td>3.2 ☆</td>
+          <td>4</td>
+          <td>Bugün 15:10</td>
+          <td>Biraz fazla tatlı geldi.</td>
+        </tr>
+        <tr>
+          <td><img class="food-img" src="assets/ordek-konfi.jpg" alt="">Ördek Konfi</td>
+          <td>4.5 ★</td>
+          <td>12</td>
+          <td>Dün 21:05</td>
+          <td>Alerjen bilgisi faydalı oldu.</td>
+        </tr>
+        <tr>
+          <td><img class="food-img" src="assets/narenciyeli-feta-salata.jpg" alt="">Narenciyeli Feta Salata</td>
+          <td>5 ★</td>
+          <td>5</td>
+          <td>Dün 19:40</td>
+          <td>Badem oranı biraz daha az olabilir, portakalın ekşisi ile çok güzelmiş.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="side-lists">
+    <div class="panel-card">
+      <div class="card-head">
+        <h3>En Çok Beğenilen Ürünler</h3>
+        <button>Tümünü Gör ›</button>
+      </div>
+
+<div class="rank-list">
+  <div><span>1 Tavuk Bowl</span><i><em style="width:96%"></em></i><b>4.8</b></div>
+  <div><span>2 Somon Izgara</span><i><em style="width:94%"></em></i><b>4.7</b></div>
+  <div><span>3 Trüf Mantarlı Risotto</span><i><em style="width:92%"></em></i><b>4.6</b></div>
+  <div><span>4 Cheesecake</span><i><em style="width:86%"></em></i><b>4.3</b></div>
+  <div><span>5 Acılı Karides</span><i><em style="width:84%"></em></i><b>4.2</b></div>
+</div>
+
+    <div class="panel-card">
+      <div class="card-head">
+        <h3>Düşük Puan Alan Ürünler</h3>
+        <button>Tümünü Gör ›</button>
+      </div>
+
+<div class="rank-list danger">
+  <div><span>1 Burger</span><i><em style="width:58%"></em></i><b>2.9</b></div>
+  <div><span>2 Karidesli Linguine</span><i><em style="width:62%"></em></i><b>3.1</b></div>
+  <div><span>3 Vegan Bowl</span><i><em style="width:64%"></em></i><b>3.2</b></div>
+  <div><span>4 Cheesecake</span><i><em style="width:64%"></em></i><b>3.2</b></div>
+  <div><span>5 Trüf Mantarlı Makarna</span><i><em style="width:66%"></em></i><b>3.3</b></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="bottom-grid">
+  <div class="panel-card">
+    <div class="card-head">
+      <h3>Masa Bazlı Geri Bildirim</h3>
+      <button>Tümünü Gör ›</button>
+    </div>
+
+    <div class="bar-chart">
+      <span style="--h:42%"></span>
+      <span style="--h:58%"></span>
+      <span style="--h:38%"></span>
+      <span style="--h:65%"></span>
+      <span style="--h:52%"></span>
+      <span style="--h:95%"></span>
+      <span style="--h:70%"></span>
+      <span style="--h:48%"></span>
+      <span style="--h:34%"></span>
+      <span style="--h:64%"></span>
+      <span style="--h:36%"></span>
+      <span style="--h:50%"></span>
+    </div>
+  </div>
+
+  <div class="panel-card">
+    <div class="card-head">
+      <h3>Geri Bildirim Trendi</h3>
+      <button>Tümünü Gör ›</button>
+    </div>
+
+    <div class="trend-card">
+      <svg viewBox="0 0 400 160" preserveAspectRatio="none">
+        <polyline points="0,110 60,75 120,45 180,78 240,70 300,98 380,45"
+          fill="none" stroke="#47763e" stroke-width="5" stroke-linecap="round" />
+      </svg>
+      <div class="trend-labels">
+        <span>20 May</span><span>21 May</span><span>22 May</span><span>23 May</span><span>24 May</span><span>25 May</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel-card allergen-card">
+    <div class="card-head">
+      <h3>Alerjen Bilgisi Değerlendirmesi</h3>
+      <button>Tümünü Gör ›</button>
+    </div>
+
+    <div class="donut-row">
+      <div class="donut">
+        <span>Toplam<br><b>128</b></span>
+      </div>
+      <div class="donut-info">
+        <p><strong>%82</strong> Yeterli Buldu</p>
+        <p><strong>%18</strong> Geliştirilmeli</p>
+      </div>
+    </div>
+
+    <div class="tip">İpucu: Alerjen bilgilerini ürün kartlarında daha görünür hale getirin.</div>
+  </div>
+</section>
+  </main>
+  <script src="menuzen-data.js"></script>
+    <script src="panel.js"></script>
+    <script src="panel.js"></script>
+</body>
+</html>
